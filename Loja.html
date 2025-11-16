@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Loja — Informatica+</title>
+  <!-- Ligação ao ficheiro CSS externo -->
+  <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+
+<body>
+  <!-- ======================= CABEÇALHO ======================= -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1 class="logo">Informatica+</h1>
+
+      <!-- Menu controlado por checkbox (sem JavaScript) -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <!-- Navegação principal -->
+      <nav class="main-nav">
+        <ul class="nav">
+          <li><a href="Index.html">Página Inicial</a></li>
+          <li><a href="Quem somos.html">Quem Somos</a></li>
+          <li><a href="Servicos.html">Serviços</a></li>
+          <li><a href="Loja.html" class="active">Loja</a></li>
+          <li><a href="Contactos.html">Contactos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================= CONTEÚDO PRINCIPAL ======================= -->
+  <main class="container">
+    <h2>Loja — Produtos em destaque</h2>
+
+    <!-- Grelha de produtos -->
+    <section class="products-grid">
+      <!-- ===================== PRODUTO 1 ===================== -->
+      <article class="product-card">
+        <img src="./imagens/Item1.png" alt="Portátil Lenovo Legion 9i" class="responsive-img">
+        <h3>Portátil Lenovo Legion 9i 18IAX10-837 18" Eclipse Black</h3>
+        <p class="price">5999.99€</p>
+        <p>Portátil de alto desempenho com ecrã 18" e processador Intel® Core™ Ultra 9.</p>
+        <div class="product-buttons">
+          <button class="btn-comprar">Comprar</button>
+          <label for="modal1" class="btn-especificacoes">Especificações</label>
+        </div>
+      </article>
+
+      <!-- Modal do produto 1 -->
+      <input type="checkbox" id="modal1" hidden>
+      <div class="modal">
+        <div class="modal-content">
+          <div class="fechar-modal"><label for="modal1">Fechar ✖</label></div>
+          <h3>Especificações Técnicas — Lenovo Legion 9i</h3>
+          <pre>
+Processador: Intel® Core™ Ultra 9 275HX 24-Core, com Turbo até 5.40 GHz, 36 MB Cache
+NPU TOPS / Desempenho AI: 36 TOPS
+Sistema Operativo: Windows 11 Pro
+
+Memória RAM:
+192GB (4x48GB) DDR5-5200MHz
+4 x Slots SO-DIMM (2 x ocupados / 2 x livres) p/ expansibilidade total até 192GB
+
+Ecrã:
+18" WQUXGA (3840x2400) IPS 520nits Glossy, 100% DCI-P3, 240Hz / 440Hz, Dolby Vision®, G-SYNC®, DisplayHDR™ 400
+
+Placa Gráfica:
+Intel® Graphics + NVIDIA® GeForce RTX™ 5090 24GB GDDR7
+
+Armazenamento:
+SSD 2TB M.2 2280 PCIe® 5.0x4 Performance NVMe® + SSD 2TB M.2 2280 PCIe 4.0x4 NVMe
+
+WebCam:
+5.0MP + IR com E-shutter
+
+Comunicações:
+Intel® Killer™ Wi-Fi® 7 BE1750x, 802.11be 2x2 + Bluetooth 5.4
+
+Interface:
+2 x USB-A (USB 10Gbps / USB 3.2 Gen 2)
+1 x USB-A (USB 10Gbps / USB 3.2 Gen 2), Always On
+1 x USB-C® (USB 10Gbps / USB 3.2 Gen 2)
+2 x Thunderbolt™ 5, com USB PD 95-100W e DisplayPort™ 2.1
+1 x HDMI® 2.1 (8K/60Hz)
+1 x Headphone / microphone combo jack (3.5mm)
+1 x Ethernet (2.5GbE RJ-45)
+1 x Leitor de Cartões
+1 x Power connector
+
+Áudio:
+Sistema de 6 altifalantes (2 woofers duplos, 2 tweeters)
+Amplificador inteligente
+Áudio Nahimic
+
+Teclado:
+Layout PT-PT, Retroiluminado, Numérico
+
+Bateria:
+99.9Wh
+
+Dimensões:
+403 x 296.9 x 23.9–27.95 mm
+
+Peso:
+Aproximadamente 3.5 kg
+          </pre>
+        </div>
+      </div>
+
+      <!-- ===================== PRODUTOS 2–5 ===================== -->
+      <!-- ===================== PRODUTO 2 ===================== -->
+<article class="product-card">
+  <img src="./imagens/Item2.png" alt="Teclado Mecânico Steelseries Apex Pro TKL" class="responsive-img">
+  <h3>Teclado Mecânico Steelseries Apex Pro TKL Wireless Gen 3 US RGB Preto</h3>
+  <p class="price">€299.99</p>
+  <p>Interruptores OmniPoint 3.0 com sensor magnético analógico, até 100 milhões de toques.</p>
+  <div class="product-buttons">
+    <button class="btn-comprar">Comprar</button>
+    <label for="modal2" class="btn-especificacoes">Especificações</label>
+  </div>
+</article>
+<input type="checkbox" id="modal2" hidden>
+<div class="modal">
+  <div class="modal-content">
+    <div class="fechar-modal"><label for="modal2">Fechar ✖</label></div>
+    <h3>Especificações — Teclado Steelseries Apex Pro TKL</h3>
+    <pre>
+Interruptores de chave: OmniPoint 3,0 Interruptores HiperMagnéticos Ajustáveis
+Classificação do interrutor: Até 100 milhões de toques no teclado
+Memória a bordo: 5 perfis personalizados
+Processador: ARM de 32 bits
+Pontos de atuação ajustáveis: 0.1 mm - 4.0 mm
+Tempo de resposta: 0.7 ms
+Conexão: Wireless 2.4 GHz, Bluetooth, Com fio
+Autonomia da bateria: Wireless 37.5h / Bluetooth 45h
+Iluminação: RGB por tecla
+Dimensões: 355 x 129 x 42 mm
+Peso: 1038 g
+    </pre>
+  </div>
+</div>
+
+<!-- ===================== PRODUTO 3 ===================== -->
+<article class="product-card">
+  <img src="./imagens/Item3.png" alt="Tapete de Rato Razer Strider Chroma" class="responsive-img">
+  <h3>Tapete de Rato Razer Strider Chroma</h3>
+  <p class="price">€159.90</p>
+  <p>Tapete híbrido com superfície em poliéster, 900x370 mm, espessura 4 mm.</p>
+  <div class="product-buttons">
+    <button class="btn-comprar">Comprar</button>
+    <label for="modal3" class="btn-especificacoes">Especificações</label>
+  </div>
+</article>
+<input type="checkbox" id="modal3" hidden>
+<div class="modal">
+  <div class="modal-content">
+    <div class="fechar-modal"><label for="modal3">Fechar ✖</label></div>
+    <h3>Especificações — Tapete Razer Strider Chroma</h3>
+    <pre>
+Dimensões: 900 x 370 mm
+Espessura: 4 mm
+Superfície: Poliester
+Tipo tapete: Híbrido
+    </pre>
+  </div>
+</div>
+
+<!-- ===================== PRODUTO 4 ===================== -->
+<article class="product-card">
+  <img src="./imagens/Item4.png" alt="Rato Óptico Steelseries Aerox 3 RGB" class="responsive-img">
+  <h3>Rato Óptico Steelseries Aerox 3 RGB Wireless/Bluetooth 18000DPI Preto</h3>
+  <p class="price">€109.90</p>
+  <p>Rato ergonómico com sensor óptico TrueMove Air, até 18000 DPI, 3 modos de ligação.</p>
+  <div class="product-buttons">
+    <button class="btn-comprar">Comprar</button>
+    <label for="modal4" class="btn-especificacoes">Especificações</label>
+  </div>
+</article>
+<input type="checkbox" id="modal4" hidden>
+<div class="modal">
+  <div class="modal-content">
+    <div class="fechar-modal"><label for="modal4">Fechar ✖</label></div>
+    <h3>Especificações — Rato Steelseries Aerox 3</h3>
+    <pre>
+Sensor: Óptico, SteelSeries TrueMove Air
+Resolução: 100-18000 DPI
+IPS: 400
+Aceleração: 40G
+Polling rate: 1000Hz / 1 ms
+Formato: Ergonómico, destro
+Botões: 6
+Iluminação: 3 zonas RGB
+Conectividade: 2.4GHz / Bluetooth 5.0
+Autonomia: Até 80h (2.4GHz) / Até 200h (Bluetooth)
+Material: Plástico ABS
+Compatibilidade: Windows, Mac, Xbox, Linux
+Dimensões: 120 x 57 x 21 mm
+Peso: 68g
+    </pre>
+  </div>
+</div>
+
+<!-- ===================== PRODUTO 5 ===================== -->
+<article class="product-card">
+  <img src="./imagens/Item5.png" alt="Cadeira Gaming Noblechairs DAWN Black Edition" class="responsive-img">
+  <h3>Cadeira Gaming/Escritório Noblechairs DAWN Black Edition</h3>
+  <p class="price">€549.90</p>
+  <p>Cadeira ajustável, ergonómica, com apoios de braços e encosto reguláveis.</p>
+  <div class="product-buttons">
+    <button class="btn-comprar">Comprar</button>
+    <label for="modal5" class="btn-especificacoes">Especificações</label>
+  </div>
+</article>
+<input type="checkbox" id="modal5" hidden>
+<div class="modal">
+  <div class="modal-content">
+    <div class="fechar-modal"><label for="modal5">Fechar ✖</label></div>
+    <h3>Especificações — Cadeira Noblechairs DAWN</h3>
+    <pre>
+Cor primária: Preto
+Costas ajustáveis: Sim
+Apoios de braços ajustáveis: Sim
+Altura ajustável: Sim
+Função de inclinação: Sim
+Altura do encosto: 85 cm
+Largura do encosto: 29 cm (interior) / 55 cm (exterior)
+Posição sentada mais alta: 56 cm
+Posição sentada mais baixa: 43 cm
+Altura dos apoios de braços: 59-78 cm
+Profundidade do assento: 47 cm
+Largura do assento: 40-53 cm
+Apoio lombar ajustável integrado: Sim
+Tipo de rodas: Chão duro / Chão macio
+Tamanho da roda: 60 mm
+Ângulo máximo de inclinação: 110°
+Peso máximo recomendado: 110 kg
+    </pre>
+  </div>
+</div>
+
+    </section>
+
+    <p style="margin-top:30px;">Preços justos para os melhores produtos.</p>
+  </main>
+
+  <!-- ======================= RODAPÉ ======================= -->
+  <footer class="site-footer">
+    © 2025 Informatica+
+  </footer>
+</body>
+</html>

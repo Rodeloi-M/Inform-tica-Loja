@@ -1,0 +1,76 @@
+<!doctype html> <!-- Declaração do tipo de documento HTML -->
+<html lang="pt"> <!-- Define o idioma da página -->
+<head>
+  <meta charset="utf-8"> <!-- Codificação de caracteres UTF-8 -->
+  <meta name="viewport" content="width=device-width,initial-scale=1"> <!-- Responsividade para dispositivos móveis -->
+  <title>Contactos — Informatica+</title> <!-- Título da página -->
+  <link rel="stylesheet" href="estilos/estilo.css"> <!-- Ligação ao ficheiro CSS principal -->
+</head>
+
+<body>
+  <!-- ======================= CABEÇALHO / NAVEGAÇÃO ======================= -->
+  <header class="site-header"> <!-- Cabeçalho principal com gradiente azul -->
+    <div class="container header-flex"> <!-- Container flexível para logo e menu -->
+      <h1 class="logo">Informatica+</h1> <!-- Logo ou nome da empresa -->
+
+      <!-- Checkbox para controlar a visibilidade do menu em ecrãs pequenos -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">☰</label> <!-- Ícone do menu -->
+
+      <!-- Menu de navegação principal -->
+      <nav class="main-nav">
+        <ul class="nav">
+          <li><a href="Index.html">Página Inicial</a></li> <!-- Link para página inicial -->
+          <li><a href="Quem somos.html">Quem Somos</a></li> <!-- Link para página de quem somos -->
+          <li><a href="Servicos.html">Serviços</a></li> <!-- Link para serviços -->
+          <li><a href="Loja.html">Loja</a></li> <!-- Link para loja -->
+          <li><a href="Contactos.html">Contactos</a></li> <!-- Página atual -->
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================= CONTEÚDO PRINCIPAL ======================= -->
+  <main class="container"> <!-- Secção principal centralizada -->
+    <h2>Contactos</h2> <!-- Título principal da página -->
+    <p>Preencha o formulário e responderemos o mais breve possível.</p> <!-- Texto introdutório -->
+
+    <!-- ======================= FORMULÁRIO DE CONTACTO ======================= -->
+    <form id="contact-form" class="contact-form"> <!-- Formulário com estilo flexível em coluna -->
+      <label>Nome: <input type="text" id="nome" required></label> <!-- Campo para o nome -->
+      <label>Email: <input type="email" id="email" required></label> <!-- Campo para email -->
+      <label>Assunto: <input type="text" id="assunto"></label> <!-- Campo opcional para assunto -->
+      <label>Mensagem: <textarea id="mensagem" rows="6"></textarea></label> <!-- Área de texto para mensagem -->
+      <button type="submit">Enviar</button> <!-- Botão de envio -->
+    </form>
+
+    <!-- ======================= IMAGEM / LOCALIZAÇÃO ======================= -->
+      <img src="./imagens/capa.png" alt="capa" class="responsive-img"> <!-- Imagem da loja ou localização -->
+  </main>
+
+  <!-- ======================= RODAPÉ ======================= -->
+  <footer class="site-footer"> <!-- Rodapé com estilo consistente com outras páginas -->
+    <div class="container">© 2025 Informatica+</div> <!-- Direitos reservados -->
+  </footer>
+
+  <!-- ======================= SCRIPT PARA ABRIR OUTLOOK ======================= -->
+  <script>
+    // Adiciona evento ao formulário para abrir cliente de email
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault(); // Impede envio padrão do formulário
+
+      // Captura os valores dos campos do formulário e codifica para URL
+      const nome = encodeURIComponent(document.getElementById('nome').value);
+      const email = encodeURIComponent(document.getElementById('email').value);
+      const assunto = encodeURIComponent(document.getElementById('assunto').value || "Sem assunto");
+      const mensagem = encodeURIComponent(document.getElementById('mensagem').value);
+
+      // Cria link mailto para abrir cliente de email (Outlook, Gmail, etc.)
+      const mailtoLink = `mailto:teuemail@exemplo.com?subject=${assunto}&body=Nome:%20${nome}%0AEmail:%20${email}%0AMensagem:%20${mensagem}`;
+
+      // Abre o cliente de email com os dados preenchidos
+      window.location.href = mailtoLink;
+    });
+  </script>
+</body>
+</html>
